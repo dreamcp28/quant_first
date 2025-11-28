@@ -1,0 +1,8 @@
+# 测试模型
+# 这是一个简单的测试模型，用于验证系统功能
+version=1.0
+feature_names=last_15min_slope,last_30min_volume_ratio,rsi6,above_ma5,bias20,volume_ratio,market_up_ratio,shanghai_change,zt_continue_return
+model_type=lightgbm
+best_iteration=100
+num_iterations=100
+tree_info=test_model
